@@ -60,32 +60,55 @@
           <div class="role-input-container">
             <div class="role-select-container">
               <span class="form-sub-heading">Role</span>
-              <div class="form-input-container">
-                <select>
-                  <optgroup label="Specialist">
-                    <option value="owner">Owner</option>
-                    <option value="partner">Partner</option>
-                    <option value="associate">Associate</option>
-                  </optgroup>
-                  <optgroup label="Others">
-                    <option value="hygienist">Hygienist</option>
-                    <option value="director">Practice Success Director</option>
-                    <option value="partner-growth">
-                      Strategic Growth Partner
-                    </option>
-                    <option value="consultant">Treatment Consultant</option>
-                    <option value="custom">Custom Role</option>
-                  </optgroup>
-                </select>
+              <div class="custom-dropdown-wrapper">
+                <input
+                  type="checkbox"
+                  id="role-toggle"
+                  class="dropdown-toggle"
+                />
+                <label for="role-toggle" class="custom-dropdown">
+                  <span class="selected-option">Specialist (Partner)</span>
+                  <img src="assets/chevron-down-black.png" />
+                </label>
+                <ul class="dropdown-list">
+                  <li class="separator">Specialist</li>
+                  <li data-value="owner">Owner</li>
+                  <li data-value="partner">Partner</li>
+                  <li data-value="associate">Associate</li>
+                  <div class="dropdown-seperator"></div>
+                  <li class="separator">Others</li>
+                  <li data-value="hygienist">Hygienist</li>
+                  <li data-value="practice-director">
+                    Practice Success Director
+                  </li>
+                  <li data-value="strategic-partner">
+                    Strategic Growth Partner
+                  </li>
+                  <li data-value="treatment-consultant">
+                    Treatment Consultant
+                  </li>
+                  <li data-value="custom-role">Custom Role</li>
+                </ul>
               </div>
             </div>
             <div class="role-select-container">
               <span class="form-sub-heading">Specialty Type</span>
-              <div class="form-input-container">
-                <select>
-                  <option value="specialist">Select</option>
-                  <option value="1">Option 1</option>
-                </select>
+              <div class="custom-dropdown-wrapper">
+                <input
+                  type="checkbox"
+                  id="specialty-toggle"
+                  class="dropdown-toggle"
+                />
+                <label for="specialty-toggle" class="custom-dropdown">
+                  <span class="selected-option">Select</span>
+                  <img src="assets/chevron-down-black.png" />
+                </label>
+                <ul class="dropdown-list">
+                  <li data-value="Periodontist">Periodontist</li>
+                  <li data-value="Endodontist">Endodontist</li>
+                  <li data-value="Oral-Surgeon">Oral Surgeon</li>
+                  <li data-value="Prosthodontist">Prosthodontist</li>
+                </ul>
               </div>
             </div>
           </div>
@@ -98,19 +121,37 @@
           <span class="form-heading">Select Location:</span>
           <div class="role-input-container">
             <div class="role-select-container">
-              <div class="form-input-container">
-                <select>
-                  <option value="select">Select</option>
-                  <option value="1">Option 1</option>
-                </select>
+              <div class="custom-dropdown-wrapper">
+                <input
+                  type="checkbox"
+                  id="location1-toggle"
+                  class="dropdown-toggle"
+                />
+                <label for="location1-toggle" class="custom-dropdown">
+                  <span class="selected-option">Select</span>
+                  <img src="assets/chevron-down-black.png" />
+                </label>
+                <ul class="dropdown-list">
+                  <li data-value="option1">Option 1</li>
+                  <li data-value="option2">Option 2</li>
+                </ul>
               </div>
             </div>
             <div class="role-select-container">
-              <div class="form-input-container">
-                <select>
-                  <option value="select">Select</option>
-                  <option value="1">Option 1</option>
-                </select>
+              <div class="custom-dropdown-wrapper">
+                <input
+                  type="checkbox"
+                  id="location2-toggle"
+                  class="dropdown-toggle"
+                />
+                <label for="location2-toggle" class="custom-dropdown">
+                  <span class="selected-option">Select</span>
+                  <img src="assets/chevron-down-black.png" />
+                </label>
+                <ul class="dropdown-list">
+                  <li data-value="option1">Option 1</li>
+                  <li data-value="option2">Option 2</li>
+                </ul>
               </div>
             </div>
           </div>
